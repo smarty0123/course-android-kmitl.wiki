@@ -1,4 +1,5 @@
 # สิ่งที่เรียนในวันนี้
-### 1.Linear Layout => เป็นlayoutที่เรียงกันเป็นลำดับชั้น
-### 2.Relative Layout => ต้องมีตัวแม่เป็นหลักในการเชื่อม
-### 3.Constraint Layout => เป็นlayoutที่ต้องเชื่อมต่อกับตัวแนวตั้งและแนวนอนอย่างน้อย1ด้าน
+## Layoutต่างๆ
+### 1.Linear Layout
+### 2.Relative Layout
+### 3.Constraint Layout
