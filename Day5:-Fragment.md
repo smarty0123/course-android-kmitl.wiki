@@ -3,5 +3,7 @@
 2. Fragment มีlifecycleของตัวเอง
 3. ถ้าใช้ add จะทำการเพิ่ม fragment โดยที่จะเห็นภาพซ้อนกัน
 4. Replace จะทำการ pop fragment ตัวบนสุด และเอาตัวเองพร้อมสีของพื้นหลังของ activity มาวางข้างบนสุดของ stack
+5. ช่วยจัดหน้าเป็นGroup แปะที่หน้า Activity
+6. Fragment สามารถวางซ้อนกันหลายๆชั้น บน Activity ได้
 
 
