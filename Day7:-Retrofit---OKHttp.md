@@ -2,4 +2,5 @@
 background process คือ แอพสามารถทำงานได้โดยไม่ได้เปิดแอพอยู่ เช่น แอพนาฬิกาปลุก
 ## json viewer เป็น plugin ทำให้json ไฟล์สวยๆ
 
-maven.google.com เปิดให้ใช้แล้วว
+maven.google.com เปิดให้ใช้แล้วว<br>
+glide มีไว้ให้ใช้เพื่อโหลดรูป 
