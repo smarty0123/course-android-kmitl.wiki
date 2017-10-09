@@ -1,9 +1,9 @@
 # สิ่งที่ได้เรียนรู้ในห้องเรียน
-background process คือ แอพสามารถทำงานได้โดยไม่ได้เปิดแอพอยู่ เช่น แอพนาฬิกาปลุก<br>
-ระหว่าง json กับ xml นั้น json จะอ่านง่ายกว่าและประหยัดbandwidthกว่าxml<br>
-json viewer เป็น plugin ที่ทำให้jsonไฟล์สวยๆ เป็นระเบียบ อ่านง่ายขึ้น<br>
-maven.google.com เปิดให้ใช้แล้ววเย่<br>
-glide มีไว้ให้ใช้เพื่อโหลดรูป 
+-background process คือ แอพสามารถทำงานได้โดยไม่ได้เปิดแอพอยู่ เช่น แอพนาฬิกาปลุก<br>
+-ระหว่าง json กับ xml นั้น json จะอ่านง่ายกว่าและประหยัดbandwidthกว่าxml<br>
+-json viewer เป็น plugin ที่ทำให้jsonไฟล์สวยๆ เป็นระเบียบ อ่านง่ายขึ้น<br>
+-maven.google.com เปิดให้ใช้แล้ววเย่<br>
+-glide มีไว้ให้ใช้เพื่อโหลดรูป 
 
 ## อ่านเพิ่มได้ที่
 - [The best pdf in the world.](https://github.com/up1/course-android-kmitl/blob/master/slide/day07/retrofit_pdf.pdf)<br>
