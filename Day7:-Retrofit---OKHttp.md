@@ -6,7 +6,7 @@
 -glide มีไว้ให้ใช้เพื่อโหลดรูป 
 # สิ่งที่ได้เรียนรู้จากการทำการบ้าน
 1.ได้ใช้ Spinner ในการทำ drop down list <br>
--[ตัวอย่างการใช้ Spinner](https://devahoy.com/posts/android-spinner-example/)
+-[ตัวอย่างการใช้ Spinner](https://devahoy.com/posts/android-spinner-example/)<br>
 2.การทำImageViewCircle<br>
 -[github ของhdodenhof](https://github.com/hdodenhof/CircleImageView)
 ## อ่านเพิ่มได้ที่
