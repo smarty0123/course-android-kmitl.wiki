@@ -5,7 +5,7 @@
 -maven.google.com เปิดให้ใช้แล้ววเย่<br>
 -glide มีไว้ให้ใช้เพื่อโหลดรูป 
 # สิ่งที่ได้เรียนรู้จากการทำการบ้าน
-ได้ใช้ Spinner ในการทำ drop down list 
+ได้ใช้ Spinner ในการทำ drop down list <br>
 -[ตัวอย่างการใช้ Spinner](https://devahoy.com/posts/android-spinner-example/)
 ## อ่านเพิ่มได้ที่
 - [The best pdf in the world.](https://github.com/up1/course-android-kmitl/blob/master/slide/day07/retrofit_pdf.pdf)<br>
