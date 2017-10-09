@@ -4,7 +4,7 @@
 -json viewer เป็น plugin ที่ทำให้jsonไฟล์สวยๆ เป็นระเบียบ อ่านง่ายขึ้น<br>
 -maven.google.com เปิดให้ใช้แล้ววเย่<br>
 -glide มีไว้ให้ใช้เพื่อโหลดรูป<br>
-- [The best pdf in the world.](https://github.com/up1/course-android-kmitl/blob/master/slide/day07/retrofit_pdf.pdf)<br>
+- [เอกสารประกอบการเรียน](https://github.com/up1/course-android-kmitl/blob/master/slide/day07/retrofit_pdf.pdf)<br>
 # สิ่งที่ได้เรียนรู้จากการทำการบ้าน
 1.ได้ใช้ Spinner ในการทำ drop down list <br>
 -[ตัวอย่างการใช้ Spinner](https://devahoy.com/posts/android-spinner-example/)<br>
