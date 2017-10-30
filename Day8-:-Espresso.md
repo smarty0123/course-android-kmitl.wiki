@@ -24,5 +24,5 @@ android {
 # สิ่งที่ได้เรียนรู้จากการบ้าน
 การเทสRecyclerViewด้วย Espresso<br>
 ซึ่งเรียนรู้จาก [Espresso – Testing RecyclerViews at Specific Positions โดย PATRICK BACON](https://spin.atomicobject.com/2016/04/15/espresso-testing-recyclerviews/)
-
-[บทความEspresso :: UI Test สำหรับ Android application](http://www.somkiat.cc/android-ui-test-with-espresso/)
+แหล่งเรียนรู้เพิ่มเติม
+- [บทความEspresso :: UI Test สำหรับ Android application](http://www.somkiat.cc/android-ui-test-with-espresso/)
